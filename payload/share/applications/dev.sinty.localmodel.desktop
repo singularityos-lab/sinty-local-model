@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
 Name=Local Model
-Comment=Answers Sinty AI on this computer, without sending anything out
+Comment=Runs Sinty AI on this computer. Nothing is sent out.
 NoDisplay=true
 Terminal=false
